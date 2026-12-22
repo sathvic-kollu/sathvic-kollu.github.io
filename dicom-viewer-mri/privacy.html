@@ -33,10 +33,12 @@ Store and the Apple App Store. It applies to every version of the app.</p>
     <li>Your medical images, reports and the details inside them are opened and processed <strong>on your device only</strong>.
       We never upload them, and we have no server that receives them.</li>
     <li>There is <strong>no account</strong> and no sign-in. We do not ask for your name, email or phone number.</li>
-    <li>When you share a study, names, IDs, dates and hospital details are <strong>removed by default</strong>.</li>
+    <li>When you share DICOM files, names, IDs, dates and hospital details in the file information are
+      <strong>removed by default</strong>. Text printed inside a picture cannot be removed.</li>
     <li>The free version shows ads served by <strong>Appodeal</strong> and the ad networks it works with, and
-      app-open ads from <strong>Google AdMob</strong>. They collect device and advertising data, described below. You can manage your choices in the app under
-      Settings &rsaquo; Privacy &rsaquo; <strong>Privacy choices</strong>. Buying Pro removes all ads.</li>
+      app-open ads from <strong>Google AdMob</strong>. They collect device and advertising data, described below. Where the
+      law requires it, you can manage your choices in the app under Settings &rsaquo; Privacy &rsaquo;
+      <strong>Privacy choices</strong>. Buying Pro removes all ads.</li>
     <li>We do not use Firebase, analytics or crash-reporting SDKs of our own.</li>
     <li>The app is for viewing and education only. It is not a medical device and not for diagnosis.</li>
   </ul>
@@ -49,15 +51,15 @@ Store and the Apple App Store. It applies to every version of the app.</p>
     <li><strong>Studies you import</strong>: DICOM images and any reports or files you open with the app, including the
       patient details, dates and hospital information written inside them, plus a small index of your studies.</li>
     <li><strong>Settings</strong>: for example whether you accepted the intended-use notice, the "Anonymise when sharing"
-      switch, overlay text, and a count of studies opened (used to space out ads and the rating prompt).</li>
-    <li><strong>Purchase status</strong>: whether Pro is unlocked, cached so the app works offline.</li>
+      switch, overlay text, notifications, and counts of app starts and studies opened (used to space out ads).</li>
+    <li><strong>Purchase status</strong>: whether Pro or a 3D pass is unlocked, cached so the app works offline.</li>
     <li><strong>Report text you paste into "Explain my report"</strong>: looked up against a built-in word list on your
       device, never sent anywhere. It is not saved unless you turn on "Keep this text on this phone"; turning that
       off removes it.</li>
   </ul>
-  <p>Imported studies are excluded from device and cloud backups made by the app. Files reach the app only through the
-  system file picker or when you share them to the app; the app does not request access to your photo library or
-  general storage and does not use the camera.</p>
+  <p>Imported studies and report text you keep are left out of device and cloud backups, including iCloud and computer
+  backups on iPhone and iPad. Files reach the app only through the system file picker or when you share them to the
+  app; the app does not read your photo library or general storage and does not use the camera.</p>
 </section>
 
 <section id="information-we-collect">
@@ -70,7 +72,8 @@ Store and the Apple App Store. It applies to every version of the app.</p>
 
 <section id="ads">
   <h2>4. Advertising (Appodeal, partner networks and Google AdMob)</h2>
-  <p>The free version shows three kinds of full-screen ads. Ads are never shown over your images.</p>
+  <p>The free version shows three kinds of full-screen ads. Ads are never shown over your images. The current iPhone
+  and iPad version shows app-open ads only.</p>
   <ul>
     <li><strong>Interstitial ads</strong> at natural breaks (for example after you close a study) and
       <strong>rewarded video ads</strong> that you choose to watch, provided by <strong>Appodeal</strong>
@@ -97,16 +100,23 @@ Store and the Apple App Store. It applies to every version of the app.</p>
   <p>To choose and show ads, measure them and prevent fraud, Appodeal, these networks and Google AdMob may collect from
   your device:</p>
   <ul>
-    <li>the <strong>advertising ID</strong> (Google advertising ID on Android) and other device or app-instance identifiers;</li>
-    <li>your <strong>IP address</strong>, from which an approximate (city or region level) location can be derived;</li>
+    <li>the <strong>advertising ID</strong> (Google advertising ID on Android), app-set ID, Android ID and other device,
+      app-instance or user identifiers;</li>
+    <li>your <strong>IP address</strong>, from which an approximate location (such as
+      country, city or postcode area) can be derived;</li>
     <li><strong>device information</strong> such as make, model, operating system and version, language, screen size, time
-      zone, network type and carrier;</li>
-    <li><strong>ad interactions</strong> such as ads requested, shown, clicked or watched to the end;</li>
-    <li>technical <strong>diagnostics</strong> about the ad software (for example errors and load times).</li>
+      zone, network type and carrier, device settings (including accessibility and font size), battery, memory and
+      storage, device start time, motion and other sensor signals, and security signals;</li>
+    <li><strong>ad interactions</strong> such as ads requested, shown, clicked or watched to the end, and other
+      <strong>app activity</strong> such as when and how long the app is used;</li>
+    <li><strong>purchase history</strong>: Unity Ads states that its software collects it. The app itself does not send your
+      purchases to any ad company;</li>
+    <li>technical <strong>diagnostics and performance data</strong> (for example crash logs, errors, load times, memory and
+      storage).</li>
   </ul>
   <p>The app never passes your images, the details inside your studies, file names or any health information to
-  Appodeal, Google AdMob or the ad networks, and we do not send them custom targeting data about you. Ads are not loaded on screens
-  that show a study. On iPhone and iPad the app does not ask for App Tracking Transparency permission, so the
+  Appodeal, Google AdMob or the ad networks, and we do not send them custom targeting data about you. Ads are never shown on screens
+  that show a study, but the ad software may load the next ad in the background while the app is open. On iPhone and iPad the app does not ask for App Tracking Transparency permission, so the
   advertising identifier (IDFA) is not available to ad networks.</p>
   <p>You can reset or delete your advertising ID, or opt out of personalised ads, in your device settings (Android:
   Settings &rsaquo; Privacy &rsaquo; Ads).</p>
@@ -114,15 +124,18 @@ Store and the Apple App Store. It applies to every version of the app.</p>
 
 <section id="consent">
   <h2>5. Consent and your privacy choices</h2>
-  <p>Before any ads start (including Google AdMob app-open ads), the app runs Appodeal's consent manager (Stack Consent Manager, built on Google's User Messaging
-  Platform, a Google-certified consent management platform). Where the law requires it, including the European Economic
-  Area, the United Kingdom, Switzerland and US states with privacy laws, it shows a consent or opt-out message.
+  <p>Before any ad software starts, on Android, iPhone and iPad, the app checks Google's consent form (Google's User
+  Messaging Platform, a Google-certified consent management platform). No ads are requested until it allows them.
+  Where the law requires it, including the European Economic Area, the United Kingdom, Switzerland and US states with
+  privacy laws, it shows a consent or opt-out message. Appodeal's own consent manager (Stack Consent Manager) runs
+  after it when Appodeal starts, and may show a second message.
   Your answer is stored on your device in the industry-standard consent format that Appodeal, its partners and
   Google AdMob read. It controls whether partners may store or access information on your device and whether ads can be
   personalised. Where you do not consent, partners may still show non-personalised ads where the law permits.</p>
   <p>You can change your answer at any time in the app: <strong>Settings &rsaquo; Privacy &rsaquo; Privacy choices</strong>
   (shown where your region requires it). In US states this is also where you can opt out of the "sale" or "sharing" of
-  personal information for targeted advertising. Buying Pro stops all ads and ad data collection by the app.</p>
+  personal information for targeted advertising. Buying Pro removes all ads at once; ad software that is already
+  running stops when the app is closed and is not started the next time you open the app.</p>
 </section>
 
 <section id="purchases">
@@ -141,8 +154,12 @@ Store and the Apple App Store. It applies to every version of the app.</p>
   file on your device and hands it to the app you pick (for example email or a messaging app); that app's privacy
   policy then applies. We do not receive a copy.</p>
   <p><strong>Anonymise when sharing</strong> is on by default: it removes names, patient IDs, dates and hospital details
-  from shared DICOM files. If you turn it off, shared files include the original patient details. Some images have
-  text burned into the pixels, which anonymisation cannot remove; the app warns you when it finds such images.</p>
+  from the file information of shared DICOM files, and replaces the unique identifiers. It follows the basic profile of
+  the DICOM standard (PS3.15, Annex E), except that series names (for example "T2 AX") are kept. If you turn it off,
+  shared files include the original patient details.</p>
+  <p>Some images have text burned into the pixels, which anonymisation cannot remove. The app warns you before sharing
+  DICOM files that say they have such text or are of a kind that often has it (for example ultrasound), and asks you to
+  check the picture before you share a picture. Not every file declares such text, so always look first.</p>
 </section>
 
 <section id="notifications">
@@ -155,10 +172,15 @@ Store and the Apple App Store. It applies to every version of the app.</p>
 <section id="permissions">
   <h2>9. Device permissions</h2>
   <ul>
-    <li><strong>Internet</strong>: used for ads, the store purchase check and opening links. Your images are never sent.</li>
-    <li><strong>Notifications</strong>: only if you turn notifications on.</li>
-    <li>No camera, microphone, contacts, location or photo-library permissions are requested. Files are opened through
-      the system picker, which gives the app access only to the files you choose.</li>
+    <li><strong>Internet</strong>, network and Wi-Fi state: used for ads and the store purchase check. Your images are never sent.</li>
+    <li><strong>Advertising ID</strong> and Android advertising services (ad ID, attribution and topics): used by the ad
+      software described above.</li>
+    <li><strong>Notifications</strong>, vibration and running after a restart (Android): for the optional notifications.
+      The app asks for permission to notify only when you turn notifications on.</li>
+    <li><strong>Add to photos</strong> (iPhone and iPad): if you choose "Save Image" when sharing a picture, iOS may ask you to
+      let the app add it. This permission is add-only; the app cannot see your photos.</li>
+    <li>The app does not ask for camera, microphone, contacts or location access and never reads your photo library.
+      Files are opened through the system picker, which gives the app access only to the files you choose.</li>
   </ul>
 </section>
 
@@ -173,7 +195,10 @@ Store and the Apple App Store. It applies to every version of the app.</p>
   <h2>11. Keeping and deleting your data</h2>
   <ul>
     <li>Studies stay on your device until you delete them. Delete one study from the Library, or everything with
-      <strong>Settings &rsaquo; Privacy &rsaquo; Delete all studies</strong>. Deletion cannot be undone.</li>
+      <strong>Settings &rsaquo; Privacy &rsaquo; Delete all studies</strong>, which also removes copies made for sharing,
+      unfinished imports and report text you kept. Deletion cannot be undone.</li>
+    <li>Copies made for sharing stay in the app's private temporary storage until the next export or, at the latest, the
+      first time you start the app after a day.</li>
     <li><strong>Uninstalling the app removes all of its data</strong> from your device, including studies, settings and the
       cached purchase status. Your purchase itself stays with your store account and can be restored.</li>
     <li>Because we hold no account or server copy, there is nothing for us to delete on our side. Data collected by
@@ -184,8 +209,8 @@ Store and the Apple App Store. It applies to every version of the app.</p>
 
 <section id="security">
   <h2>12. Security</h2>
-  <p>Studies are kept in the app's private storage, which other apps cannot read, and are not included in backups made
-  by the app. Connections made by the ad and store software use encryption (HTTPS). Keep your device locked to
+  <p>Studies are kept in the app's private storage, which other apps cannot read, and are left out of device and cloud
+  backups. The ad and store companies state that their software encrypts data it sends. Keep your device locked to
   protect your studies; anyone who can unlock your device can open the app.</p>
 </section>
 
@@ -194,7 +219,7 @@ Store and the Apple App Store. It applies to every version of the app.</p>
   <p>Depending on where you live (for example under the GDPR in the EEA and UK, or US state laws such as the CCPA/CPRA),
   you may have rights to access, correct, delete or port your personal information, to object to or restrict
   processing, to withdraw consent, and to opt out of the sale or sharing of personal information or targeted
-  advertising. You can exercise ad-related choices directly in the app (Privacy choices) and your device settings.
+  advertising. You can exercise ad-related choices in the app (Privacy choices, where shown) and your device settings.
   For anything else, email us; we will answer within the time the law requires and will not treat you differently for
   using your rights. You may also complain to your local data protection authority.</p>
   <p>Legal bases (EEA/UK): consent for storing or accessing information on your device and for personalised ads;
@@ -217,8 +242,8 @@ Store and the Apple App Store. It applies to every version of the app.</p>
 
 <section id="changes">
   <h2>16. Changes to this policy</h2>
-  <p>If we change this policy, we will update the effective date above and, for important changes, tell you in the app
-  before the change applies.</p>
+  <p>If we change this policy, we will update the effective date above and, for important changes, tell you in the app or
+  in its store release notes.</p>
 </section>
 
 <section id="contact">
